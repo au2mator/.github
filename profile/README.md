@@ -15,10 +15,30 @@ The au2mator Self-Service Portal gives users and help desk staff a form for a re
 
 Every repository README lists the requirements, input parameters, and the commands the script uses.
 
-## Time-limited access and privileged identities
 
-- [AD-Time-Based-Group-Membership](https://github.com/au2mator/AD-Time-Based-Group-Membership): add a user to an Active Directory group for a limited time (Just-in-Time access).
-- For privileged roles on-premises and in Azure, au2mator offers a [Privileged Identity Management (PIM) solution](https://au2mator.com/privileged-identity-management/?utm_source=github&utm_medium=social&utm_campaign=OrgProfile&utm_content=Readme) that works without Microsoft Entra ID P2 and without Microsoft 365 E5 licenses.
+## Beyond scripts: au2mator solutions
+
+The scripts in this organization are building blocks. These ready-made solutions from au2mator build on them:
+
+### Hybrid PIM: Privileged Identity Management without Microsoft licenses
+
+Privileged Identity Management for **on-premises and Azure** that works **without Microsoft Entra ID P2 and without Microsoft 365 E5 licenses**. One portal for privileged access, optional approval, role management that defines who may request which roles, and an audit trail. A good start for Just-in-Time access is [AD-Time-Based-Group-Membership](https://github.com/au2mator/AD-Time-Based-Group-Membership).
+[Privileged Identity Management](https://au2mator.com/privileged-identity-management/?utm_source=github&utm_medium=social&utm_campaign=OrgProfile&utm_content=Readme) | [Book a PIM call](https://au2mator.com/book-a-pim-call/?utm_source=github&utm_medium=social&utm_campaign=OrgProfile&utm_content=Readme)
+
+### Least Privileged Report (LPR): Azure App Registration security report
+
+An automated security report for all app registrations and Graph permissions in your Azure tenant, delivered by email. It runs as a PowerShell runbook in your own Azure Automation, with no agent and no VM, and your data stays in your tenant. The report maps the used API endpoints to the required permissions, classifies every app as *Optimal*, *Excessive*, *Unmatched*, or *No Activity*, and monitors expiring secrets and certificates. Also available as a managed service.
+[Least Privileged Report](https://au2mator.com/ms-least-privileged-report/?utm_source=github&utm_medium=social&utm_campaign=OrgProfile&utm_content=Readme) | [Interactive demo report](https://au2mator.com/lpr-demo-report/?utm_source=github&utm_medium=social&utm_campaign=OrgProfile&utm_content=Readme)
+
+### App Registration Management: control Azure app registrations from creation to decommissioning
+
+Structured requests with optional approval (for example by the CISO), clear ownership, alerts for expiring secrets and certificates, renewal by IT or delegated to the app owner, periodic permission reviews, cleanup of unused app registrations, and full documentation of every change. The building blocks are in this organization: [AZURE-Create-Azure-Application-Registration](https://github.com/au2mator/AZURE-Create-Azure-Application-Registration), [AZURE-Add-Owner-to-Azure-App-Reg](https://github.com/au2mator/AZURE-Add-Owner-to-Azure-App-Reg), [AZURE-Add-Secret-to-Azure-App-Reg](https://github.com/au2mator/AZURE-Add-Secret-to-Azure-App-Reg), and [AZURE-Delete-Secret-from-Azure-App-Reg](https://github.com/au2mator/AZURE-Delete-Secret-from-Azure-App-Reg).
+[Application Registration Management](https://au2mator.com/application-registration/?utm_source=github&utm_medium=social&utm_campaign=OrgProfile&utm_content=Readme) | [Book an app registration call](https://au2mator.com/book-a-app-reg-call/?utm_source=github&utm_medium=social&utm_campaign=OrgProfile&utm_content=Readme)
+
+### Help Desk Automation: resolve requests without admin rights
+
+The help desk triggers approved actions through guided forms in the self-service portal, while a protected service account does the work in the background. That means fewer escalations to second and third level, first-contact resolution, integration with your ticket system, and an audit-ready log of every action. Typical examples are MFA resets, out-of-office messages, and one-time passwords in Entra ID.
+[Help Desk Automation](https://au2mator.com/help-desk/?utm_source=github&utm_medium=social&utm_campaign=OrgProfile&utm_content=Readme) | [Book a help desk call](https://au2mator.com/book-a-helpdesk-call/?utm_source=github&utm_medium=social&utm_campaign=OrgProfile&utm_content=Readme)
 
 ## Repositories by area
 
